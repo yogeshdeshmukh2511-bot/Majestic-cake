@@ -7,3 +7,4 @@
 4. ५-८ मिनिटांनी काम पूर्ण झाल्यावर त्या run मध्ये खाली "majestic-cakes-apk" डाउनलोड करा. त्यातली app-debug.apk फोनमध्ये install करा.
 
 टीप: हा debug APK आहे. Play Store वर टाकण्यासाठी signed release APK/AAB लागेल.
+
