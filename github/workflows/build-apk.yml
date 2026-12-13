@@ -15,6 +15,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - run: mkdir -p www && cp -n index.html www/index.html || true
       - run: npm install
       - run: npx cap add android
       - run: pip install pillow && python3 make_icons.py
